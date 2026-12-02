@@ -1,3 +1,9 @@
+# /// byk-alias
+# name = "jiahao"
+# desc = "模拟黑客风格终端输出"
+# pip = ["click","rich"]
+# ///
+
 from __future__ import annotations
 
 import random

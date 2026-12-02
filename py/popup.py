@@ -1,3 +1,9 @@
+# /// byk-alias
+# name = "popup"
+# desc = "随机显示多个弹窗"
+# pip = ["click"]
+# ///
+
 import click
 import tkinter as tk
 import random
